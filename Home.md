@@ -13,11 +13,11 @@ Zoom Video Communications is an American remote conference services company base
 
 ## Task 1: How to do download Zoom on your Windows using Chrome
 
- Prerequisites
+** Prerequisites**
 
 You use a Google Chrome browser. 
 
- Steps
+ **Steps**
 
 Zoom offers a full-featured Basic Plan for free with unlimited meetings. Try Zoom for as long as you like there is no trial period. 
 
