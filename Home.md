@@ -13,11 +13,18 @@ Zoom Video Communications is an American remote conference services company base
 
 ## Task 1: How to do download Zoom on your Windows using Chrome
 
-Zoom offers a full-featured Basic Plan for free with unlimited meetings. Try Zoom for as long as you like - there is no trial period.
+ Prerequisites
 
-1. Open your Chrome browser.
-2. Navigate to the Zoom Homepage (https://zoom.us/).
-3. First put your e-mail adress and then click on the Sign Up Free button on the midle of the website. This will ask you to verify your e-mail( you must add your date of birth. They will send to you a confirmation e-mail.  
+You use a Google Chrome browser. 
+
+ Steps
+
+Zoom offers a full-featured Basic Plan for free with unlimited meetings. Try Zoom for as long as you like there is no trial period. 
+
+1. Navigate to the Zoom Homepage (https://zoom.us/).
+2. Enter your e-mail adress.
+3. Click on the Sign Up Free button. In the dialog that appears, verify your e-mail. You must also add your date of birth. Zoom will send to you a  
+confirmation e-mail. 
 
 ![](https://github.com/ana-lauracastro/docu-2020/blob/master/2020-06-24%20(3).png)
 
@@ -28,8 +35,11 @@ Zoom offers a full-featured Basic Plan for free with unlimited meetings. Try Zoo
 
 ##  Task 2: How to start your meeting on Zoom
 
-1. Zoom will show up three options of how you want to join the meeting. The 3 options are: with video off, with video on or just screen sharing. 
+1. You use choose one of these ways to join the Zoom meeting:
 
+*  With your video turned off.
+*  With your video turned on.
+*  With screen sharing.
 
 ![](https://github.com/ana-lauracastro/docu-2020/blob/master/2020-06-24%20(11).png)
 
