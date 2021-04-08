@@ -4,7 +4,12 @@
 
 ## Concept: What is Zoom?
 
-Zoom Video Communications is an American remote conference services company based in San Jose, California. It provides a "Zoom" remote conferencing service that combines video conferencing, online meetings, chat and mobile collaboration.
+Zoom Video Communications is an American remote conference services company based in San Jose, California. The tool "Zoom" is a remote conferencing service. It allows you to combine:
+
+* Video conferencing
+* Online meetings
+* Chat
+* Mobile collaboration
 
 ## Task 1: How to do download Zoom on your Windows using Chrome
 
@@ -48,7 +53,7 @@ Zoom offers a full-featured Basic Plan for free with unlimited meetings. Try Zoo
 
 1. Mike. Let's you speak with the another person on the zoom. 
 2. Camera. Allows the participants see you. 
-3. Participantes. You can see the people how are participate the meeting. 
+3. Participantes. You can see the people how are in the meeting. 
 4. Chat. Here you can communicate to another person. 
 5. Share Screen. Allows you to share your computer screen with others.
 6. Record. If you click on this button you can record all your meeting.
